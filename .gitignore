@@ -1,0 +1,19 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Build and deploy output
+node_modules/
+.vercel/
+dist/
+
+# The rulebook is copyrighted. Link to it, do not commit it.
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vercel

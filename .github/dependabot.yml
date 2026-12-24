@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # The app has no dependencies. This entry keeps the GitHub Actions
+  # versions current if a workflow is added later.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
