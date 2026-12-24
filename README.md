@@ -2,6 +2,7 @@
 
 A small public web app. Contest officials and contestants search the Toastmasters Speech Contest Rulebook and find the rule, the page, and a link that opens the PDF at that page.
 
+**Live app:** <https://speech-contest-faq.vercel.app>
 **Rulebook:** Speech Contest Rulebook, July 1, 2026 to June 30, 2027. Item 1171, Rev. 12/2025.
 **Answers:** 166, in nine categories.
 
